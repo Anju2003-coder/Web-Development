@@ -1,0 +1,17 @@
+body
+{
+    background-color: rgb(204, 147, 185);
+    color: white;
+}
+td{
+    border: 2px solid black;
+}
+.red{
+    background-color: red;
+}
+.bg-yellow{
+    color: yellow;
+}
+#seconddiv{
+    background-color: blue;
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form action="post">
+        <div>
+            <label for="username">Enter your username</label>
+            <input type="text" required name="username" placeholder="Enter your Name" id="username">
+        </div>
+        <div>
+            <label for="male">Male</label>
+            <input type="radio" name="gender" value="male" id="male">
+            <label for="female">Female</label>
+            <input type="radio" name="gender" value="female" id="female">
+        </div>
+        <div>
+            <input type="checkbox" name="subscribe" id="subscribe" value="yes">
+            <label for="subscribe">Subscribe to my Channel</label>
+        </div>
+        <div>
+            <label for="comment">Enter your comment Here</label>
+            <textarea name="comment" rows="4" cols="50" id="comment"> Enter Your Comment here...</textarea>
+        </div>
+        <div>
+            <select name="state" id="state">
+                <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                <option value="Bihar">Bihar</option>
+                <option value="Chhattisgarh">Chhattisgarh</option>
+                <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+            </select>
+        </div>
+    </form>
+</body>
+</html>

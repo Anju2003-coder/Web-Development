@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Child Selector */
+        div>p{
+            color:bisque;
+            background-color: blueviolet;
+        }
+        /* Decendant Selector */
+        /* div p{
+            color:rgb(164, 141, 218);
+            background-color: rgb(20, 225, 20);
+        } */
+         
+         /* Universal Selector */
+        *{
+            margin:0;
+            padding: 0;
+        }
+
+        /* Pseudo Selector */
+        a:visited{
+            color:brown
+        }
+        a:link{
+            color:aqua
+        }
+        a:active{
+            background-color: blueviolet;
+        }
+        a:hover{
+            background-color: bisque;
+        }
+    </style>
+</head>
+<body>
+    <div class="one">
+        I am a selector
+
+    </div>
+    <div>
+        I am Div but still not styled 
+    </div>
+    <div>
+        <p>I am making an example of Child Selector</p>
+    </div>
+    <div>
+        <article>
+            <p>Hello I am an example of Descendent Selector</p>
+        </article>
+    </div>
+    <a href="https://www.w3.org/TR/WCAG21/#background-on-wcag-2">WCAG Guidelines</a>
+</body>
+</html>
